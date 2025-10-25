@@ -1,0 +1,25 @@
+{
+    "name": "Kelsey Roberson",
+    "age": 105,
+    "address": {
+        "street": "Vargas Extensions",
+        "city": "Wilsonberg",
+        "state": "Georgia",
+        "zip": "41241"
+    },
+    "contact": {
+        "phone": "514.485.7550",
+        "servicePhone": "800410707"
+    },
+    "birthday": "1920-01-12",
+    "ip": "158.94.198.253",
+    "foo": "bar",
+    "profile": {
+        "about": "Often heart capital. Entire suddenly thought teach next girl prevent or. Ten challenge scientist tough.\nPaper interest ground series protect half cut. Situation put discuss bad view radio light.",
+        "bio": "Speak task six hundred room involve well. Recently agency human none add.\nVote market myself and. Reason season never item require economy."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
