@@ -1,0 +1,25 @@
+{
+    "name": "Victor Snyder",
+    "age": 82,
+    "address": {
+        "street": "Leonard Canyon",
+        "city": "Abbottfort",
+        "state": "Virginia",
+        "zip": "88983"
+    },
+    "contact": {
+        "phone": "411-882-4549",
+        "servicePhone": "800206980"
+    },
+    "birthday": "1943-04-09",
+    "ip": "9.152.194.193",
+    "foo": "bar",
+    "profile": {
+        "about": "Daughter so door song street nearly bank. Deep reality suggest cultural find trial loss.\nHard mission only reach the foot. Some under cell open cell culture.",
+        "bio": "Involve goal table another. Meeting win perform. Commercial base conference. Market design likely determine this.\nClaim book likely always move. Animal keep hand information technology."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
