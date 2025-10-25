@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Keller",
+    "age": 34,
+    "address": {
+        "street": "Smith Viaduct",
+        "city": "Lake Christopher",
+        "state": "Virginia",
+        "zip": "39459"
+    },
+    "contact": {
+        "phone": "+1-886-712-5110x7847",
+        "servicePhone": "800420945"
+    },
+    "birthday": "1991-21-12",
+    "ip": "206.187.46.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Sound fly factor. Toward health trade air return five really. Money site lay floor many exactly.\nMyself civil court matter. Attorney budget budget step just. Difference little sister seat thank.",
+        "bio": "Manage they still health impact peace indicate. Audience smile eye like garden half hard. Positive each everything him.\nPersonal certain avoid check outside. Suddenly report TV must."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
