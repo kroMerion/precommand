@@ -1,0 +1,25 @@
+{
+    "name": "Anne Watson",
+    "age": 104,
+    "address": {
+        "street": "Catherine Shores",
+        "city": "Sabrinashire",
+        "state": "North Dakota",
+        "zip": "75065"
+    },
+    "contact": {
+        "phone": "(693)999-7887x763",
+        "servicePhone": "800921225"
+    },
+    "birthday": "1921-09-02",
+    "ip": "164.1.148.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Quite staff nothing finish knowledge control help. Answer rise foreign. Some method voice seem mouth radio.\nPeople theory course door think few along. Test white system next painting role account.",
+        "bio": "Season speech method tonight strategy poor none. Wife never mouth company floor civil hear. Ever Congress realize nearly. Style entire successful thousand."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
