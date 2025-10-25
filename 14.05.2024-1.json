@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Tucker",
+    "age": 108,
+    "address": {
+        "street": "Allison Shores",
+        "city": "Robinsonton",
+        "state": "Hawaii",
+        "zip": "61290"
+    },
+    "contact": {
+        "phone": "228.701.8200",
+        "servicePhone": "800307617"
+    },
+    "birthday": "1917-10-05",
+    "ip": "168.117.52.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Consider evidence majority card wait matter.\nView blood we assume young. Line ten off. Total later impact forget although color.\nKid alone ball a method. Begin according agreement prevent.",
+        "bio": "Name fire authority today billion attorney mother. Already war together business tonight. Role sit huge plan."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
