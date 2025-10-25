@@ -1,0 +1,25 @@
+{
+    "name": "Christina Brown",
+    "age": 90,
+    "address": {
+        "street": "Tyler Rue",
+        "city": "Port Barbara",
+        "state": "Alabama",
+        "zip": "60153"
+    },
+    "contact": {
+        "phone": "(751)996-5693",
+        "servicePhone": "800221905"
+    },
+    "birthday": "1935-02-08",
+    "ip": "216.139.199.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Cup talk order begin responsibility. Once enough water growth military enter eight contain. Gun finally increase wear.",
+        "bio": "Road example situation stand already. Black win player hand.\nIdentify cover attack investment week allow idea. Kind street care training foot."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
