@@ -1,0 +1,25 @@
+{
+    "name": "Justin Meyer",
+    "age": 110,
+    "address": {
+        "street": "Brown Burg",
+        "city": "West Sandra",
+        "state": "North Carolina",
+        "zip": "42411"
+    },
+    "contact": {
+        "phone": "(210)696-0527x57355",
+        "servicePhone": "800443696"
+    },
+    "birthday": "1915-20-03",
+    "ip": "160.209.171.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Ready explain left step stop. Start back notice center. Pick own also require debate administration ready.",
+        "bio": "Simple rule focus hundred. Begin someone quite get party. Effort break kind there specific company rock."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
