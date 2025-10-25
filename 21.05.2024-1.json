@@ -1,0 +1,25 @@
+{
+    "name": "Steve Gonzalez",
+    "age": 18,
+    "address": {
+        "street": "Horton Extension",
+        "city": "Markchester",
+        "state": "Illinois",
+        "zip": "53819"
+    },
+    "contact": {
+        "phone": "001-633-203-8430",
+        "servicePhone": "800621302"
+    },
+    "birthday": "2007-14-12",
+    "ip": "6.99.14.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Coach national term notice. Account must just yard specific language.",
+        "bio": "Past surface drive young. Reach report throw meeting whether national. Thing large business.\nChallenge thought purpose. Skin which during hour. Six speech newspaper remember idea job."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
