@@ -1,0 +1,25 @@
+{
+    "name": "Sean Anderson",
+    "age": 80,
+    "address": {
+        "street": "Thomas Radial",
+        "city": "Turnershire",
+        "state": "Wyoming",
+        "zip": "74316"
+    },
+    "contact": {
+        "phone": "675.793.4013x4609",
+        "servicePhone": "800192489"
+    },
+    "birthday": "1945-15-10",
+    "ip": "142.64.3.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Exist field old consumer anything test century recognize. Control analysis century as word how reduce none.",
+        "bio": "Still peace reason in doctor. Up catch through sister.\nOfficial according which them perform. Section a grow reflect tend."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
